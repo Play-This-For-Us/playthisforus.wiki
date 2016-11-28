@@ -42,4 +42,4 @@ To run the application on localhost:3000, run the following command
 foreman s -p 3000
 `
 
-If successful, you can view the project at [http://localhost:3000/](http://localhost:3000/)
+If successful, you can view the application at [http://localhost:3000/](http://localhost:3000/)
