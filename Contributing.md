@@ -12,7 +12,7 @@ We also use CoffeeLint for CoffeeScript, with the configuration file `coffeelint
 These are just recommendations, and you don't have to have your code pass entirely.
 
 #### Test cases
-If you add features, please write [RSpec](http://rspec.info/) test cases. Even if you don't please run the tests to ensure that they work.
+If you add features, please write [RSpec](http://rspec.info/) test cases. Even if you don't add anything new, run the tests to ensure that they work.
 
 Run rspec: `foreman r rspec`
 
