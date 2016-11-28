@@ -22,7 +22,7 @@ Enter the directory for the project and run the following command
 
 ## Configuring the Environment
 [Register an application with Spotify](https://developer.spotify.com/my-applications/) and make note of the client ID and secret.
-Create a file called .env with the follwing contents (see .env-example for more, such as setting datbase username and password if needed):
+Create a file called .env with the follwing contents (see [.env-example](https://github.com/Play-This-For-Us/playthisforus/blob/master/.env-example) for more, such as setting datbase username and password if needed):
 
     SPOTIFY_CLIENT_ID=your_spotify_client_id
 
