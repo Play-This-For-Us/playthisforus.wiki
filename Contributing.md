@@ -17,6 +17,6 @@ If you add features, please write [RSpec](http://rspec.info/) test cases. Even i
 Run rspec: `foreman r rspec`
 
 ## Making the Pull Request
-Once you make your changes, make a pull request on GitHub. Somewhere in the description, include a user story (as a ___, I want to ___, so that ___) that describes the change. Also include an estimate of how long it took to complete the change.
+Once you make your changes, make a pull request on GitHub. Somewhere in the description, include a user story (as a [role], I want [thing], so that [end result]) that describes the change. Also include an estimate of how long it took to complete the change.
 
 This pull request will be reviewed by at least one developer and then can be merged.
